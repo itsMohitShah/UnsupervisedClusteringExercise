@@ -194,7 +194,7 @@ if __name__ == '__main__':
     parser.add_argument('--max_k', type=int, default=10)
     parser.add_argument('--standardize', action='store_true', help='Standardize features before clustering')
     parser.add_argument('--random_state', type=int, default=0)
-    parser.add_argument('--copy', dest='copy', action='store_true', help='Copy files instead of moving (default)')
+    parser.add_argument('--copy', dest='copy', default=True, action='store_true', help='Copy files instead of moving')
     parser.add_argument('--move', dest='copy', action='store_false', help='Move files into clusters instead of copying')
     parser.add_argument('--sample_size', type=int, default=None, help='Subsample for silhouette search to speed up')
     args = parser.parse_args()

@@ -52,6 +52,7 @@ def load_features(npz_path):
 def run_pca(features, n_components=50, whiten=False, random_state=0):
     pca = PCA(n_components=n_components, whiten=whiten, random_state=random_state)
     emb = pca.fit_transform(features)
+    print("Embedding shape:", emb.shape)
     return emb, pca
 
 

@@ -98,6 +98,7 @@ def extract_features(input_dir, output_file, batch_size=32, device='cpu', image_
                 feats = model(imgs)
 
             feats = feats.view(feats.size(0), -1).cpu().numpy()
+            print("Feature shape:", feats.shape)
             all_feats.append(feats)
             filenames.extend(names)
 

@@ -109,7 +109,7 @@ if __name__ == "__main__":
     parser.add_argument("--image_size", type=int, default=224, help="Output image size (pixels)")
     args = parser.parse_args()
 
-    shapes = ["circle", "triangle", "square", "pentagon", "star",
+    shapes = ["circle", "triangle", "square", "star",
               "hollow_circle", "hollow_triangle", "hollow_square"]
 
     generate_dataset(args.num_images, args.num_colors, shapes, args.output_dir, image_size=args.image_size)
